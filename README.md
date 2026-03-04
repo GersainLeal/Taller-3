@@ -126,3 +126,66 @@ src/app/modules/users/components/table-users/
 - Todos los componentes deben pertenecer a un NgModule
 - Mantener una estructura clara favorece la escalabilidad y mantenibilidad
 - Usar Angular CLI evita errores de configuración manual
+
+## 🌐 Sección 2 (Malla Extra - Consumo de APIs)
+
+Se agregaron dos módulos adicionales consumiendo APIs públicas reales con `HttpClient`:
+
+- **CountriesModule**
+	- Ruta: `/countries`
+	- API: `https://restcountries.com/v3.1/all?fields=name,capital,region,population,flags,cca2`
+	- Servicio: `CountriesService`
+	- Página principal: `ListCountriesComponent`
+	- Tabla: `TableCountriesComponent`
+
+- **GamesModule**
+	- Ruta: `/games`
+	- API: `https://www.freetogame.com/api/games`
+	- Servicio: `GamesService`
+	- Página principal: `ListGamesComponent`
+	- Tabla: `TableGamesComponent`
+
+### 🧩 Tipado de respuestas API
+
+Las interfaces de ambos módulos fueron definidas siguiendo el formato de estructuras que genera Quicktype, para tipar correctamente las respuestas JSON:
+
+- `src/app/modules/countries/interfaces/countries.interface.ts`
+- `src/app/modules/games/interfaces/games.interface.ts`
+
+### ✅ Navegación
+
+El `Navbar` incluye acceso directo a los 4 módulos:
+
+- Usuarios
+- Productos
+- Países
+- Juegos
+
+## 📝 Cambios realizados
+
+Se realizaron ajustes para cumplir los criterios de evaluación del taller, especialmente en documentación técnica y estabilidad de pruebas.
+
+### 📚 Documentación técnica (Compodoc)
+
+- Se agregaron bloques JSDoc en `countries` y `games` siguiendo el mismo estilo de documentación usado en `users` y `products`.
+- Se documentaron:
+	- Servicios
+	- Componentes contenedores
+	- Componentes de tabla
+	- Páginas principales
+	- Interfaces y propiedades
+- Objetivo: elevar la cobertura de documentación y cumplir el mínimo exigido en el taller.
+
+### ✅ Pruebas unitarias
+
+- Se corrigieron los tests de tabla de `countries` y `games` en su configuración de `TestBed` para incluir `SharedModule`.
+- Estado actual de pruebas:
+	- `20` suites pasadas de `20`
+	- `68` tests pasados de `68`
+
+### 🔁 Comandos de verificación
+
+```bash
+npm run test -- --runInBand --watch=false
+npm run compodoc
+```

@@ -1,0 +1,27 @@
+<table class="table table-striped border">
+	<thead>
+		<tr>
+			<th scope="col">Código</th>
+			<th scope="col">País</th>
+			<th scope="col">Capital</th>
+			<th scope="col">Región</th>
+			<th scope="col">Población</th>
+		</tr>
+	</thead>
+	<tbody>
+		@for (country of countries; track country.cca2) {
+			<tr>
+				<th scope="row">{{ country.cca2 }}</th>
+				<td>{{ country.name.common }}</td>
+				<td>{{ country.capital?.[0] ?? 'Sin capital' }}</td>
+				<td>
+					<app-badge 
+						[text]="country.region"
+						[type]="getRegionBadge(country.region)" >
+					</app-badge>
+				</td>
+				<td>{{ country.population | number }}</td>
+			</tr>
+		}
+	</tbody>
+</table>

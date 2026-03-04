@@ -1,0 +1,18 @@
+{
+  "/api/restcountries": {
+    "target": "https://restcountries.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/api/restcountries": ""
+    }
+  },
+  "/api/freetogame": {
+    "target": "https://www.freetogame.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/api/freetogame": ""
+    }
+  }
+}

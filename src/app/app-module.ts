@@ -1,4 +1,5 @@
 import { CommonModule } from '@angular/common';
+import { HttpClientModule } from '@angular/common/http';
 import { NgModule, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing-module';
@@ -11,6 +12,7 @@ import { SharedModule } from './modules/shared/shared-module';
   ],
   imports: [
     SharedModule,
+    HttpClientModule,
     CommonModule,
     BrowserModule,
     AppRoutingModule,

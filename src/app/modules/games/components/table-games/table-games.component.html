@@ -1,0 +1,32 @@
+<table class="table table-striped border">
+	<thead>
+		<tr>
+			<th scope="col">ID</th>
+			<th scope="col">Título</th>
+			<th scope="col">Género</th>
+			<th scope="col">Plataforma</th>
+			<th scope="col">Lanzamiento</th>
+		</tr>
+	</thead>
+	<tbody>
+		@for (game of games; track game.id) {
+			<tr>
+				<th scope="row">{{ game.id }}</th>
+				<td>{{ game.title }}</td>
+				<td>
+					<app-badge 
+						[text]="game.genre"
+						[type]="getGenreBadge(game.genre)">
+					</app-badge>
+				</td>
+				<td>
+					<app-badge 
+						[text]="game.platform"
+						[type]="getPlatformBadge(game.platform)">
+					</app-badge>
+				</td>
+				<td>{{ game.release_date | date:'longDate' }}</td>
+			</tr>
+		}
+	</tbody>
+</table>
