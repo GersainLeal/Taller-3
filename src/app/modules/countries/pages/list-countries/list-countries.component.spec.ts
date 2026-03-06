@@ -6,6 +6,7 @@ import { CountriesService } from '../../services/countries.service';
 import { ListCountriesComponent } from './list-countries.component';
 import { TableCountriesComponent } from '../../components/table-countries/table-countries.component';
 import { Country } from '../../interfaces/countries.interface';
+import { SharedModule } from '../../../shared/shared-module';
 
 describe('ListCountriesComponent', () => {
   let component: ListCountriesComponent;
@@ -25,7 +26,7 @@ describe('ListCountriesComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [HttpClientTestingModule],
+      imports: [HttpClientTestingModule, SharedModule],
       declarations: [ListCountriesComponent, TableCountriesComponent],
     }).compileComponents();
 

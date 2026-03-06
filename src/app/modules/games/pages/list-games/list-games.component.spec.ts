@@ -6,6 +6,7 @@ import { Game } from '../../interfaces/games.interface';
 import { TableGamesComponent } from '../../components/table-games/table-games.component';
 import { GamesService } from '../../services/games.service';
 import { ListGamesComponent } from './list-games.component';
+import { SharedModule } from '../../../shared/shared-module';
 
 describe('ListGamesComponent', () => {
   let component: ListGamesComponent;
@@ -30,7 +31,7 @@ describe('ListGamesComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [HttpClientTestingModule],
+      imports: [HttpClientTestingModule, SharedModule],
       declarations: [ListGamesComponent, TableGamesComponent],
     }).compileComponents();
 
