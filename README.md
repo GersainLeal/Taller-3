@@ -131,19 +131,40 @@ src/app/modules/users/components/table-users/
 
 Se agregaron dos módulos adicionales consumiendo APIs públicas reales con `HttpClient`:
 
-- **CountriesModule**
 	- Ruta: `/countries`
 	- API: `https://restcountries.com/v3.1/all?fields=name,capital,region,population,flags,cca2`
 	- Servicio: `CountriesService`
 	- Página principal: `ListCountriesComponent`
 	- Tabla: `TableCountriesComponent`
 
-- **GamesModule**
 	- Ruta: `/games`
 	- API: `https://www.freetogame.com/api/games`
 	- Servicio: `GamesService`
 	- Página principal: `ListGamesComponent`
 	- Tabla: `TableGamesComponent`
+
+## ✅ Sección 1 (Modularidad con Angular)
+
+Se crearon dos módulos independientes adicionales para cumplir la rúbrica base de modularidad:
+
+- **OrdersModule**
+	- Ruta: `/orders`
+	- Archivo de rutas: `src/app/modules/orders/orders-routing-module.ts`
+	- Servicio: `OrdersService`
+	- Fuente de datos Core: `src/app/core/config/orders.config.ts`
+	- Interfaz: `src/app/modules/orders/interfaces/orders.interface.ts`
+	- Página principal: `ListOrdersComponent`
+	- Tabla: `TableOrdersComponent`
+
+- **SuppliersModule**
+	- Ruta: `/suppliers`
+	- Archivo de rutas: `src/app/modules/suppliers/suppliers-routing-module.ts`
+	- Servicio: `SuppliersService`
+	- Fuente de datos Core: `src/app/core/config/suppliers.config.ts`
+	- Interfaz: `src/app/modules/suppliers/interfaces/suppliers.interface.ts`
+	- Página principal: `ListSuppliersComponent`
+	- Tabla: `TableSuppliersComponent`
+
 
 ### 🧩 Tipado de respuestas API
 
