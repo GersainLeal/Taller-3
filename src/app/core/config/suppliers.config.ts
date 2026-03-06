@@ -1,5 +1,13 @@
 import { Supplier } from '../../modules/suppliers/interfaces/suppliers.interface';
 
+/**
+ * Listado de proveedores disponibles en el sistema.
+ *
+ * Esta constante simula una fuente de datos mock para pruebas,
+ * desarrollo sin backend y ejercicios academicos.
+ *
+ * @type {Supplier[]}
+ */
 export const SUPPLIERS: Supplier[] = [
   { id: 1, 
     name: 'Andina Foods', 

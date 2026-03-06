@@ -1,5 +1,13 @@
 import { Order } from '../../modules/orders/interfaces/orders.interface';
 
+/**
+ * Listado de ordenes disponibles en el sistema.
+ *
+ * Esta constante simula una fuente de datos mock para pruebas,
+ * desarrollo sin backend y ejercicios academicos.
+ *
+ * @type {Order[]}
+ */
 export const ORDERS: Order[] = [
   { id: 1, 
     customer: 'D1', 
