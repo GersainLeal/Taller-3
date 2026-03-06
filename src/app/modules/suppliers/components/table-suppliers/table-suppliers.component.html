@@ -1,0 +1,27 @@
+<table class="table table-striped border">
+  <thead>
+    <tr>
+      <th scope="col">Id</th>
+      <th scope="col">Nombre</th>
+      <th scope="col">Ciudad</th>
+      <th scope="col">Telefono</th>
+      <th scope="col">Categoria</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (supplier of suppliers; track supplier.id) {
+      <tr>
+        <th scope="row">{{ supplier.id }}</th>
+        <td>{{ supplier.name }}</td>
+        <td>{{ supplier.city }}</td>
+        <td>{{ supplier.phone }}</td>
+        <td>
+          <app-badge
+            [text]="supplier.category"
+            [type]="categoryMap[supplier.category]">
+          </app-badge>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>
