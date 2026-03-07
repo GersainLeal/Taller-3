@@ -46,7 +46,7 @@ describe('GamesService', () => {
       expect(games.length).toBe(1);
     });
 
-    const req = httpMock.expectOne('/api/freetogame/api/games');
+    const req = httpMock.expectOne('https://api.codetabs.com/v1/proxy?quest=https://www.freetogame.com/api/games');
     expect(req.request.method).toBe('GET');
     req.flush(mockGames);
   });

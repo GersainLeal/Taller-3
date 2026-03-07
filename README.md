@@ -138,7 +138,7 @@ Se agregaron dos módulos adicionales consumiendo APIs públicas reales con `Htt
 	- Tabla: `TableCountriesComponent`
 
 	- Ruta: `/games`
-	- API: `https://www.freetogame.com/api/games`
+	- API: `https://api.codetabs.com/v1/proxy?quest=https://www.freetogame.com/api/games`
 	- Servicio: `GamesService`
 	- Página principal: `ListGamesComponent`
 	- Tabla: `TableGamesComponent`
